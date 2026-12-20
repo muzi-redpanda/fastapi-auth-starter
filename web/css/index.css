@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: #f5f6fa;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.card {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h1 {
+    font-size: 22px;
+    margin-bottom: 24px;
+    color: #1a1a1a;
+}
+
+.user-box {
+    padding: 16px;
+    background: #f0f4ff;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #333;
+}
+
+.user-box strong {
+    color: #2563eb;
+}
+
+.btn {
+    width: 100%;
+    margin-top: 24px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}

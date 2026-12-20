@@ -1,0 +1,182 @@
+/* 全站共用样式：导航栏、主体、卡片、表格、页脚
+   外观沿用「课程表」项目的 style.css，只在需要处做了补充 */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  background: #f4f6fa;
+  color: #22283a;
+  line-height: 1.7;
+}
+
+.nav {
+  background: #fff;
+  border-bottom: 1px solid #e3e7f0;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  height: 58px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  gap: 8px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 16px;
+  color: #3565e0;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+}
+
+.nav-links a {
+  padding: 6px 14px;
+  border-radius: 16px;
+  color: #6b7280;
+  text-decoration: none;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.nav-links a:hover { background: #eef2ee; color: #3565e0; }
+.nav-links a.active { background: #3565e0; color: #fff; }
+
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.who { font-size: 14px; color: #6b7280; }
+.who b { color: #3565e0; }
+
+.main {
+  max-width: 960px;
+  margin: 20px auto 40px;
+  padding: 0 16px;
+}
+
+h1 { font-size: 24px; margin: 10px 0 6px; text-align: center; }
+h2 { font-size: 17px; margin: 0 0 10px; }
+
+.tip { color: #6b7280; font-size: 14px; text-align: center; }
+.tip.left { text-align: left; }
+
+.card {
+  background: #fff;
+  border: 1px solid #e3e7f0;
+  border-radius: 10px;
+  padding: 18px;
+  margin: 14px 0;
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.card-head h2 { margin: 0; }
+.card-head .spacer { margin-left: auto; }
+
+.list { margin: 0; padding-left: 22px; }
+.list li { margin: 3px 0; }
+
+.btn {
+  display: inline-block;
+  background: #3565e0;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn:hover { background: #2c55c4; }
+.btn.ghost { background: #eef1f8; color: #45506b; }
+.btn.ghost:hover { background: #e3e8f4; }
+.btn[disabled] { opacity: .55; cursor: not-allowed; }
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tab-btn {
+  border: 1px solid #dfe3ec;
+  background: #fff;
+  color: #6b7280;
+  padding: 7px 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.tab-btn.active { background: #3565e0; border-color: #3565e0; color: #fff; }
+
+.table-wrap { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 14px;
+  min-width: 760px;
+}
+
+th, td {
+  border: 1px solid #e3e7f0;
+  padding: 8px 6px;
+  text-align: center;
+  vertical-align: top;
+}
+
+th { background: #f0f4ff; color: #3565e0; }
+
+td.slot { background: #fafbfe; color: #6b7280; font-size: 13px; width: 72px; white-space: nowrap; }
+td.now { background: #fff8e1; }
+.room { color: #9098a8; font-size: 12px; }
+
+.empty { color: #98a0b3; font-size: 13px; padding: 10px 0; text-align: center; }
+
+.footer {
+  background: #fff;
+  border-top: 1px solid #e3e7f0;
+  padding: 18px 20px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.footer a { color: #3565e0; margin: 0 4px; }
+
+.mono { font-family: ui-monospace, Consolas, monospace; }
+.small { font-size: 12.5px; color: #98a0b3; }
+.center { text-align: center; }
+
+@media (max-width: 640px) {
+  .nav { padding: 0 12px; height: 52px; }
+  .logo { font-size: 16px; margin-right: 10px; }
+  h1 { font-size: 20px; }
+  th, td { font-size: 12px; padding: 6px 3px; }
+  .who { display: none; }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>注册 · 我的课表</title>
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+  <div class="bg-blur"></div>
+
+  <div class="card">
+    <div class="brand">
+      <div class="brand-mark">K</div>
+      <h1>注册新账号</h1>
+      <p class="sub">注册本站账号，用于登录查看本地课表</p>
+    </div>
+
+    <ul class="tabs">
+      <li class="tab"><a href="login.html">登录</a></li>
+      <li class="tab on">注册</li>
+    </ul>
+
+    <form id="registerForm" novalidate>
+      <div class="form-item">
+        <label for="username">用户名</label>
+        <input type="text" id="username" name="username" placeholder="3-32 位字母、数字或下划线"
+               pattern="[A-Za-z0-9_]{3,32}" autocomplete="username" required>
+        <span class="hint">3-32 位字母、数字或下划线，注册后用于登录</span>
+      </div>
+
+      <div class="form-item">
+        <label for="email">邮箱</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com"
+               autocomplete="email" required>
+        <span class="hint">用于找回，不会公开</span>
+      </div>
+
+      <div class="form-item">
+        <label for="password">密码</label>
+        <input type="password" id="password" name="password" placeholder="至少 8 位"
+               autocomplete="new-password" required>
+      </div>
+
+      <div class="form-item">
+        <label for="password2">确认密码</label>
+        <input type="password" id="password2" name="password2" placeholder="再输入一次"
+               autocomplete="new-password" required>
+      </div>
+
+      <p class="msg" id="msg" role="alert"></p>
+
+      <div class="btns">
+        <button type="submit" class="btn btn-primary" id="registerBtn">注册并登录</button>
+        <a class="btn btn-plain" href="login.html">返回登录</a>
+      </div>
+    </form>
+
+    <p class="tip">注册成功后会直接进入课表页。</p>
+  </div>
+
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>

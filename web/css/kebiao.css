@@ -1,0 +1,151 @@
+/* 课表页专用样式（配合 site.css 使用） */
+
+.banner {
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 14px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  border: 1px solid transparent;
+}
+
+.banner.info { background: #eef4ff; border-color: #d5e3ff; color: #2c55c4; }
+.banner.warn { background: #fff8e6; border-color: #f2dfae; color: #8a6100; }
+.banner.err  { background: #fdeeee; border-color: #f3c9c9; color: #b42318; }
+
+.banner b { font-weight: 700; }
+.banner .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+/* 弹窗遮罩与对话框 */
+.mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(24, 30, 48, .48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 50;
+}
+
+.mask[hidden] { display: none; }
+
+.dialog {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px 22px 20px;
+  box-shadow: 0 24px 60px rgba(20, 26, 45, .3);
+  max-height: 92vh;
+  overflow-y: auto;
+}
+
+.dialog h3 { margin: 0 0 4px; font-size: 18px; }
+.dialog .sub { margin: 0 0 16px; font-size: 13px; color: #8b93a7; line-height: 1.6; }
+
+.field { margin-bottom: 13px; }
+
+.field label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 14.5px;
+  color: #1f2430;
+  background: #f6f7fb;
+  border: 1.5px solid #e3e7f2;
+  border-radius: 10px;
+}
+
+.field input:focus {
+  outline: none;
+  background: #fff;
+  border-color: #4f6ef7;
+  box-shadow: 0 0 0 3px rgba(79, 110, 247, .14);
+}
+
+.captcha-row { display: flex; gap: 10px; align-items: center; }
+
+.captcha-row input { flex: 1; }
+
+.captcha-img {
+  width: 104px;
+  height: 38px;
+  border: 1px solid #e3e7f2;
+  border-radius: 8px;
+  background: #f6f7fb;
+  cursor: pointer;
+  flex: none;
+  /* 图片取不到时，alt 文字在框内居中显示 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #98a0b3;
+  object-fit: contain;
+}
+
+.dialog-msg {
+  min-height: 20px;
+  margin: 4px 0 12px;
+  font-size: 13px;
+  color: #dc2626;
+  line-height: 1.6;
+  word-break: break-all;
+}
+
+.dialog-msg.ok { color: #15803d; }
+
+.dialog-btns { display: flex; gap: 10px; }
+.dialog-btns .btn { flex: 1; text-align: center; }
+
+.note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #f7f9fd;
+  border-radius: 8px;
+  font-size: 12.5px;
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+/* 内嵌窗口 */
+.frame-wrap { padding: 0; overflow: hidden; }
+
+.frame-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #e3e7f0;
+  font-size: 13px;
+  color: #6b7280;
+  flex-wrap: wrap;
+}
+
+.frame-bar .spacer { margin-left: auto; }
+
+/* 今日课程 */
+.today-list { list-style: none; padding: 0; margin: 0; }
+
+.today-list li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-bottom: 1px dashed #eef0f6;
+  font-size: 14px;
+}
+
+.today-list li:last-child { border-bottom: none; }
+.today-list .t { color: #6b7280; font-size: 13px; min-width: 110px; }
+.today-list .r { color: #9098a8; font-size: 12.5px; margin-left: auto; }

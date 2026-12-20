@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的课表 · 本周课表</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/kebiao.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="logo">我的课表</div>
+    <div class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="kebiao.html" class="active">本周课表</a>
+      <a href="course.html">课程详情</a>
+      <a href="about.html">关于</a>
+    </div>
+    <div class="nav-right">
+      <span class="who">欢迎，<b id="username">…</b></span>
+      <button class="btn ghost" id="logoutBtn">退出登录</button>
+    </div>
+  </nav>
+
+  <main class="main">
+    <h1>本周课表</h1>
+    <p class="tip" id="today">正在加载今天的信息…</p>
+
+    <div class="banner info" id="stateBanner">
+      <div class="row"><span id="stateText"></span></div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-panel="week">本周课表</button>
+      <button class="tab-btn" data-panel="all">所有课表</button>
+      <button class="tab-btn" data-panel="free">空闲时段</button>
+    </div>
+
+    <!-- 本周课表 -->
+    <div id="panel-week" class="panel">
+      <div class="card">
+        <div class="card-head">
+          <h2>课程表</h2>
+          <span class="spacer"></span>
+          <button class="btn ghost" id="refreshBtn">刷新</button>
+        </div>
+        <div class="table-wrap" id="weekTable"></div>
+        <p class="small center" id="weekSource"></p>
+      </div>
+
+      <div class="card">
+        <h2>今日课程</h2>
+        <ul class="today-list" id="todayList"></ul>
+      </div>
+    </div>
+
+    <!-- 所有课表 -->
+    <div id="panel-all" class="panel" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2>全部课程</h2>
+          <span class="spacer"></span>
+          <button class="btn ghost" id="refreshAllBtn">刷新</button>
+        </div>
+        <div id="allTables"></div>
+      </div>
+    </div>
+
+    <!-- 空闲时段 -->
+    <div id="panel-free" class="panel" hidden>
+      <div class="card">
+        <h2>空闲时间</h2>
+        <ul class="list" id="freeList"></ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>我的课表 · 本地保存的第 15 周课表</p>
+    <p>
+      <a href="index.html">首页</a>
+      <a href="kebiao.html">课表</a>
+      <a href="course.html">课程</a>
+      <a href="about.html">关于</a>
+    </p>
+  </footer>
+
+  <script type="module" src="js/kebiao.js"></script>
+</body>
+</html>

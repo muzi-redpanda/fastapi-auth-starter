@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 · 我的课表</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="logo">我的课表</div>
+    <div class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="kebiao.html">本周课表</a>
+      <a href="course.html">课程详情</a>
+      <a href="about.html" class="active">关于</a>
+    </div>
+    <div class="nav-right">
+      <span class="who">欢迎，<b id="username">未登录</b></span>
+      <a class="btn ghost" id="loginLink" href="login.html">登录</a>
+      <button class="btn ghost" id="logoutBtn" hidden>退出登录</button>
+    </div>
+  </nav>
+
+  <main class="main">
+    <h1>关于本站</h1>
+
+    <div class="card">
+      <h2>数据来源</h2>
+      <p>本站课表为本地手工录入的第 15 周（2026-12-14 ~ 12-20）课程，
+         按节次 × 星期整理成标准周课表网格。</p>
+      <p class="small">
+        课程名称、教室、教师信息按当周课表填写；如后续周次有调整，需要在本地数据里更新。
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>我的课表</p>
+    <p>
+      <a href="index.html">首页</a>
+      <a href="kebiao.html">课表</a>
+      <a href="course.html">课程</a>
+      <a href="about.html">关于</a>
+    </p>
+  </footer>
+
+  <script type="module" src="js/about.js"></script>
+</body>
+</html>
